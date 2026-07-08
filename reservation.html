@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveNow | Réservation</title>
+    <meta
+      name="description"
+      content="Réservez votre voiture en quelques minutes sur la page dédiée DriveNow."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body class="reservation-page">
+    <header class="page-header">
+      <nav class="navbar">
+        <a href="index.html" class="logo">Drive<span>Now</span></a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html#voitures">Voitures</a>
+          <a href="index.html#services">Services</a>
+          <a href="index.html#avis">Avis</a>
+          <a href="about.html">À propos</a>
+          <a href="index.html#contact">Contact</a>
+        </div>
+        <div class="nav-actions">
+          <a href="index.html" class="btn back-btn">← Retour</a>
+          <a href="reservation.html" class="btn btn-dark">Réserver</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="reservation-main">
+      <section class="reservation-intro">
+        <p class="badge">Réservation dédiée</p>
+        <h1>Planifiez votre trajet en toute simplicité</h1>
+        <p>
+          Choisissez votre véhicule, vos dates et nos équipes prépareront votre location rapidement.
+        </p>
+        <div class="reservation-steps">
+          <div><strong>1.</strong> Sélectionnez votre véhicule</div>
+          <div><strong>2.</strong> Choisissez vos dates</div>
+          <div><strong>3.</strong> Confirmez votre réservation</div>
+        </div>
+      </section>
+
+      <section class="reservation-layout">
+        <div class="summary-card">
+          <h2>Pourquoi réserver ici ?</h2>
+          <ul>
+            <li>✅ Réservez en moins de 2 minutes</li>
+            <li>✅ Assistance 24/7 pendant votre location</li>
+            <li>✅ Assurance et kilométrage inclus</li>
+            <li>✅ Livraison possible à domicile</li>
+          </ul>
+          <div class="summary-highlight">
+            <strong>Offre spéciale</strong>
+            <p>Réduction de 10 % sur votre première réservation.</p>
+          </div>
+
+          <div class="vehicle-picker">
+            <h3>Choisissez votre véhicule</h3>
+            <div class="vehicle-option active" data-value="Berline Premium" data-price="59€/jour">
+              <span>Berline Premium</span>
+              <strong>59€/jour</strong>
+            </div>
+            <div class="vehicle-option" data-value="SUV Familial" data-price="79€/jour">
+              <span>SUV Familial</span>
+              <strong>79€/jour</strong>
+            </div>
+            <div class="vehicle-option" data-value="Voiture Sportive" data-price="99€/jour">
+              <span>Voiture Sportive</span>
+              <strong>99€/jour</strong>
+            </div>
+          </div>
+
+          <div class="selected-vehicle" id="selectedVehicleSummary">
+            <span class="selected-label">Véhicule sélectionné</span>
+            <strong id="selectedVehicleName">Berline Premium</strong>
+            <p id="selectedVehiclePrice">59€/jour</p>
+          </div>
+        </div>
+
+        <form class="booking-form reservation-form" id="reservationPageForm">
+          <div class="form-row">
+            <label>
+              Nom complet
+              <input type="text" name="name" placeholder="Votre nom" required />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="votre@email.com" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Lieu de prise en charge
+              <input type="text" name="pickup" placeholder="Paris" required />
+            </label>
+            <label>
+              Lieu de retour
+              <input type="text" name="returnLocation" placeholder="Lyon" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Date de départ
+              <input type="date" name="startDate" required />
+            </label>
+            <label>
+              Date de retour
+              <input type="date" name="endDate" required />
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Type de véhicule
+              <select name="carType">
+                <option>Berline Premium</option>
+                <option>SUV Familial</option>
+                <option>Voiture Sportive</option>
+              </select>
+            </label>
+            <label>
+              Téléphone
+              <input type="tel" name="phone" placeholder="06 12 34 56 78" required />
+            </label>
+          </div>
+
+          <label class="full-width">
+            Informations complémentaires
+            <textarea name="details" rows="4" placeholder="Ajoutez vos besoins particuliers..."></textarea>
+          </label>
+
+          <button type="submit" class="btn btn-primary">Confirmer ma réservation</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <a href="index.html" class="logo">Drive<span>Now</span></a>
+        <p>Location de voitures moderne, rapide et fiable.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>contact@drivenow.com</p>
+        <p>+33 1 23 45 67 89</p>
+      </div>
+    </footer>
+  </body>
+</html>

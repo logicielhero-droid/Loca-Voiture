@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriveNow | Location de voitures</title>
+    <meta
+      name="description"
+      content="Location de voitures simple, rapide et fiable. Découvrez nos véhicules premium et réservez en ligne."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="navbar">
+        <a href="index.html" class="logo">Drive<span>Now</span></a>
+        <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+        <div class="nav-links">
+          <a href="#voitures">Voitures</a>
+          <a href="#services">Services</a>
+          <a href="#avis">Avis</a>
+          <a href="about.html">À propos</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a href="reservation.html" class="btn btn-dark">Réserver</a>
+      </nav>
+
+      <div class="hero-content">
+        <div class="hero-text">
+          <p class="badge">🚗 Location premium en quelques clics</p>
+          <h1>Roulez avec style, partout et à chaque moment.</h1>
+          <p>
+            Des véhicules modernes, des tarifs transparents et un service client à votre écoute pour vos déplacements professionnels ou vacances.
+          </p>
+          <div class="hero-actions">
+            <a href="#voitures" class="btn btn-primary">Voir les voitures</a>
+            <a href="reservation.html" class="btn btn-secondary">Pourquoi nous choisir</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>4.9/5</strong><span>Clients satisfaits</span></li>
+            <li><strong>24/7</strong><span>Assistance</span></li>
+            <li><strong>150+</strong><span>Véhicules disponibles</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <img
+            src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=80"
+            alt="Voiture de luxe"
+          />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="voitures">
+        <div class="section-heading">
+          <p class="badge">Nos véhicules</p>
+          <h2>Choisissez la voiture qui vous ressemble</h2>
+        </div>
+
+        <div class="search-box">
+          <input type="text" id="carSearch" placeholder="Rechercher une voiture (berline, suv, sportive, familiale...)" />
+        </div>
+
+        <div class="cars-grid" id="carsGrid">
+          <article class="car-card" data-name="berline premium">
+            <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=800&q=80" alt="Berline premium" />
+            <div class="car-info">
+              <h3>Berline Premium</h3>
+              <p>Confort optimal pour vos déplacements urbains et voyages.</p>
+              <div class="specs">
+                <span>Auto</span>
+                <span>5 places</span>
+                <span>À partir de 59€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="suv familial">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="SUV spacieux" />
+            <div class="car-info">
+              <h3>SUV Familial</h3>
+              <p>Espace généreux et sécurité maximale pour toute la famille.</p>
+              <div class="specs">
+                <span>4x4</span>
+                <span>7 places</span>
+                <span>À partir de 79€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="sportive voiture">
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80" alt="Voiture sportive" />
+            <div class="car-info">
+              <h3>Sportive</h3>
+              <p>Un mélange de performance, de style et d’émotion.</p>
+              <div class="specs">
+                <span>Automatique</span>
+                <span>2 places</span>
+                <span>À partir de 99€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="familiale citadine">
+            <img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=800&q=80" alt="Citadine familiale" />
+            <div class="car-info">
+              <h3>Citadine Familiale</h3>
+              <p>Parfaite pour les trajets quotidiens avec un confort pratique.</p>
+              <div class="specs">
+                <span>Manuelle</span>
+                <span>5 places</span>
+                <span>À partir de 49€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="luxe premium">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Voiture de luxe" />
+            <div class="car-info">
+              <h3>Voiture de Luxe</h3>
+              <p>Un confort haut de gamme pour vos voyages les plus élégants.</p>
+              <div class="specs">
+                <span>Automatique</span>
+                <span>4 places</span>
+                <span>À partir de 129€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="utilitaire van">
+            <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80" alt="Utilitaire" />
+            <div class="car-info">
+              <h3>Utilitaire</h3>
+              <p>Idéal pour les déménagements, livraisons ou voyages de groupe.</p>
+              <div class="specs">
+                <span>Diesel</span>
+                <span>3 places</span>
+                <span>À partir de 69€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="range rover suv">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Range Rover" />
+            <div class="car-info">
+              <h3>Range Rover</h3>
+              <p>Un SUV premium robuste et élégant, parfait pour tous les trajets.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>5 places</span>
+                <span>À partir de 149€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="toyota hilux pickup">
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=800&q=80" alt="Toyota Hilux" />
+            <div class="car-info">
+              <h3>Toyota Hilux</h3>
+              <p>Pickup fiable très appréciée pour les routes et usages intensifs.</p>
+              <div class="specs">
+                <span>Pickup</span>
+                <span>5 places</span>
+                <span>À partir de 89€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="tesla model 3 electric">
+            <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&w=800&q=80" alt="Tesla" />
+            <div class="car-info">
+              <h3>Tesla Model 3</h3>
+              <p>Électrique, moderne et très performante pour un trajet urbain ou longue distance.</p>
+              <div class="specs">
+                <span>Électrique</span>
+                <span>5 places</span>
+                <span>À partir de 109€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="nissan patrol suv">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Nissan Patrol" />
+            <div class="car-info">
+              <h3>Nissan Patrol</h3>
+              <p>Un SUV robuste prisé pour les déplacements sur longues distances.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>7 places</span>
+                <span>À partir de 119€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="mitsubishi pajero suv">
+            <img src="https://images.unsplash.com/photo-1489824904134-891ab64532f1?auto=format&fit=crop&w=800&q=80" alt="Mitsubishi Pajero" />
+            <div class="car-info">
+              <h3>Mitsubishi Pajero</h3>
+              <p>Pratique, confortable et très apprécié pour les routes variées.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>7 places</span>
+                <span>À partir de 99€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="mercedes benz berline luxe">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80" alt="Mercedes Benz" />
+            <div class="car-info">
+              <h3>Mercedes Benz</h3>
+              <p>Berline de luxe élégante, confortable et très recherchée.</p>
+              <div class="specs">
+                <span>Premium</span>
+                <span>5 places</span>
+                <span>À partir de 139€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="bmw x5 suv luxe">
+            <img src="https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=800&q=80" alt="BMW X5" />
+            <div class="car-info">
+              <h3>BMW X5</h3>
+              <p>Un SUV premium haut de gamme pour un confort optimal.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>5 places</span>
+                <span>À partir de 149€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="audi q7 suv luxe">
+            <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=800&q=80" alt="Audi Q7" />
+            <div class="car-info">
+              <h3>Audi Q7</h3>
+              <p>Un SUV raffiné, spacieux et très confortable pour les longs trajets.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>7 places</span>
+                <span>À partir de 129€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="jeep grand cherokee suv">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="Jeep Cherokee" />
+            <div class="car-info">
+              <h3>Jeep Cherokee</h3>
+              <p>Robuste et stylée, idéale pour les routes variées et les escapades.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>5 places</span>
+                <span>À partir de 109€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="ford ranger pickup">
+            <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=80" alt="Ford Ranger" />
+            <div class="car-info">
+              <h3>Ford Ranger</h3>
+              <p>Pickup polyvalente très prisée pour les trajets et l’utilité.</p>
+              <div class="specs">
+                <span>Pickup</span>
+                <span>5 places</span>
+                <span>À partir de 95€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="hyundai tucson suv">
+            <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80" alt="Hyundai Tucson" />
+            <div class="car-info">
+              <h3>Hyundai Tucson</h3>
+              <p>Un SUV moderne, confortable et parfait pour les trajets quotidiens.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>5 places</span>
+                <span>À partir de 89€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="kia sportage suv">
+            <img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=800&q=80" alt="Kia Sportage" />
+            <div class="car-info">
+              <h3>Kia Sportage</h3>
+              <p>Compact, élégant et très apprécié pour son confort intérieur.</p>
+              <div class="specs">
+                <span>SUV</span>
+                <span>5 places</span>
+                <span>À partir de 84€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="lexus luxury suv">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80" alt="Lexus" />
+            <div class="car-info">
+              <h3>Lexus</h3>
+              <p>Un véhicule premium offrant raffinement, silence et élégance.</p>
+              <div class="specs">
+                <span>Premium</span>
+                <span>5 places</span>
+                <span>À partir de 139€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="porsche sportive coupe">
+            <img src="https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=800&q=80" alt="Porsche" />
+            <div class="car-info">
+              <h3>Porsche</h3>
+              <p>Sportive de prestige pour un rendu haut de gamme et dynamique.</p>
+              <div class="specs">
+                <span>Sportive</span>
+                <span>2 places</span>
+                <span>À partir de 169€/jour</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="car-card" data-name="chevrolet camaro sport">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=80" alt="Chevrolet Camaro" />
+            <div class="car-info">
+              <h3>Chevrolet Camaro</h3>
+              <p>Voiture de sport iconique, pleine de caractère et de puissance.</p>
+              <div class="specs">
+                <span>Sportive</span>
+                <span>4 places</span>
+                <span>À partir de 159€/jour</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section premium-banner">
+        <div class="banner-card">
+          <div class="banner-copy">
+            <p class="badge">Expérience premium</p>
+            <h2>Chaque trajet mérite une voiture à la hauteur de vos attentes.</h2>
+            <p>
+              Notre flotte combine confort, sécurité et style pour vos déplacements professionnels, vos week-ends et vos escapades.
+            </p>
+          </div>
+          <div class="banner-points">
+            <div class="banner-point">
+              <strong>24/7</strong>
+              <span>Assistance</span>
+            </div>
+            <div class="banner-point">
+              <strong>Livraison</strong>
+              <span>À domicile</span>
+            </div>
+            <div class="banner-point">
+              <strong>4.9/5</strong>
+              <span>Clients</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="services">
+        <div class="section-heading">
+          <p class="badge">Pourquoi nous choisir</p>
+          <h2>Une expérience de location simple et rassurante</h2>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">⚡</div>
+            <h3>Réservation rapide</h3>
+            <p>Réservez en ligne en quelques minutes, à tout moment.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3>Assurance incluse</h3>
+            <p>Votre trajet est couvert avec une protection complète.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">📍</div>
+            <h3>Livraison à domicile</h3>
+            <p>Nous livrons votre véhicule à l’adresse de votre choix.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section booking-section" id="reservation">
+        <div class="booking-card">
+          <div class="booking-copy">
+            <p class="badge">Réservation</p>
+            <h2>Réservez votre voiture en quelques secondes</h2>
+            <p>
+              Remplissez ce formulaire et notre équipe vous contactera rapidement pour confirmer votre véhicule.
+            </p>
+          </div>
+
+          <form class="booking-form" id="bookingForm">
+            <div class="form-row">
+              <label>
+                Nom complet
+                <input type="text" name="name" placeholder="Votre nom" required />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="votre@email.com" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Lieu de prise en charge
+                <input type="text" name="pickup" placeholder="Paris" required />
+              </label>
+              <label>
+                Lieu de retour
+                <input type="text" name="returnLocation" placeholder="Lyon" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Date de départ
+                <input type="date" name="startDate" required />
+              </label>
+              <label>
+                Date de retour
+                <input type="date" name="endDate" required />
+              </label>
+            </div>
+
+            <div class="form-row">
+              <label>
+                Type de véhicule
+                <select name="carType">
+                  <option>Berline Premium</option>
+                  <option>SUV Familial</option>
+                  <option>Voiture Sportive</option>
+                </select>
+              </label>
+              <label>
+                Téléphone
+                <input type="tel" name="phone" placeholder="06 12 34 56 78" required />
+              </label>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Envoyer la demande</button>
+            <p class="form-message" id="formMessage"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section testimonial-section" id="avis">
+        <div class="section-heading">
+          <p class="badge">Témoignages</p>
+          <h2>Ce que disent nos clients</h2>
+        </div>
+        <div class="testimonials">
+          <blockquote>
+            “Service impeccable, voiture impeccable. J’ai réservé en 5 minutes.”
+            <cite>— Amine, Paris</cite>
+          </blockquote>
+          <blockquote>
+            “Une équipe très professionnelle et des tarifs vraiment clairs.”
+            <cite>— Salma, Lyon</cite>
+          </blockquote>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div>
+        <a href="#" class="logo">Drive<span>Now</span></a>
+        <p>Location de voitures moderne, rapide et fiable.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <p>contact@drivenow.com</p>
+        <p>+33 1 23 45 67 89</p>
+      </div>
+    </footer>
+
+
+  </body>
+</html>
